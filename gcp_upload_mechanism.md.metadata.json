@@ -1,0 +1,5 @@
+{
+  "summary": "A detailed report explaining the complete mechanism of uploading files to Google Drive using Google Cloud APIs, covering OAuth 2.0, Application Default Credentials (ADC), scopes, API enablement, and resumable upload architecture. Includes a Mermaid flow diagram.",
+  "updatedAt": "2026-06-19T08:21:56.730288800Z",
+  "userFacing": true
+}
